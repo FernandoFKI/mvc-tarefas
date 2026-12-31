@@ -1,6 +1,6 @@
 # mvc-tarefas
 
-Lista de tarefas em Node.js com Express, EJS e MySQL, organizada no padrão MVC. Foi um trabalho do curso técnico de Informática para Internet (ITB Brasílio Flores de Azevedo), em abril de 2026.
+Lista de tarefas em Node.js com Express, EJS e MySQL, organizada no padrão MVC. Foi um trabalho do curso técnico de Informática para Internet, em abril de 2026.
 
 ## O que faz
 
@@ -17,7 +17,7 @@ Node.js, Express 4, EJS, mysql2 (pool de conexões com `promise()`), express-val
 
 Precisa do Node.js e de um MySQL.
 
-1. Crie o banco rodando `config/script_bd.sql` no MySQL (cria o banco `lista-tarefas` e a tabela `tarefas`). O `config/script_clever.txt` tem só a tabela e alguns dados, pra colar num banco que já existe (foi usado no Clever Cloud).
+1. Crie o banco rodando `config/script_bd.sql` no MySQL (cria o banco `lista-tarefas` e a tabela `tarefas`). O `config/script_clever.txt` tem só a tabela e alguns dados, pra colar num banco que já existe, como um do Clever Cloud.
 2. Crie um arquivo `.env` na raiz (ele está no `.gitignore`) com:
 
    ```
